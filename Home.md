@@ -22,7 +22,7 @@ Console.WriteLine(_navn);
 
 ```
 
-Another example
+Another example:
 
 ```C#
 
