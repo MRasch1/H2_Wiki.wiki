@@ -1,14 +1,15 @@
 ```c#
-//Access modifier, Type definition, Type name.
+//[Access modifier] [Type definition] [Type name].
 public class Person
 {
-//Access modifier, value type, type name.
+//[Access modifier] [value type] [type name].
 private string _navn;
 
 public Person(string navn="Mathias")
 {
 _navn = navn;
 Person1();
+//Metode kald.
 }
 
 public void Person1()
