@@ -1,6 +1,6 @@
 ```c#
 //Access modifier, 
-Public class Person
+public class Person
 {
 
 }
