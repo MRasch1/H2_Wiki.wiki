@@ -1,7 +1,17 @@
 ```c#
-//Access modifier, 
+//Access modifier, Type definition, Type name.
 public class Person
 {
+//Access modifier, value type, type name.
+private string _navn;
+
+public Person(string navn="Mathias")
+{
+_navn = navn;
+Person1();
+}
+
+
 
 }
 
