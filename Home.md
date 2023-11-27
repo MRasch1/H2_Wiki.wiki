@@ -19,6 +19,25 @@ public void Person1()
 Console.WriteLine(_navn);
 }
 
+}
+
+//Another example
+
+public class Person 
+{
+
+public int Alder { get; set; }
+
+public Person (int alder = 20)
+{
+Alder = alder;
+Person1();
+}
+
+public void Person1()
+{
+Console.WriteLine(Alder);
+}
 
 }
 
