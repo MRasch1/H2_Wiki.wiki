@@ -42,7 +42,7 @@ Alder = alder;
 Person1();
 }
 
-[Access modifier] [return type] [type name]
+//[Access modifier] [return type] [type name]
 public void Person1()
 {
 Console.WriteLine(Alder);
