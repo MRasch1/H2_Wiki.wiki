@@ -1,4 +1,3 @@
-<details>
 
 ```c#
 //[Access modifier] [Type definition] [Type name].
@@ -46,5 +45,3 @@ Console.WriteLine(Alder);
 }
 
 ```
-
-</details>
