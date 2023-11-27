@@ -1,4 +1,5 @@
 <details>
+
 ```c#
 //[Access modifier] [Type definition] [Type name].
 public class Person
@@ -22,4 +23,5 @@ Console.WriteLine(_navn);
 }
 
 ```
+
 </details>
