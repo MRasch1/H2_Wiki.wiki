@@ -11,6 +11,10 @@ _navn = navn;
 Person1();
 }
 
+public void Person1()
+{
+Console.WriteLine(_navn);
+}
 
 
 }
